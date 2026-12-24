@@ -4,6 +4,12 @@ A serverless AWS DevOps project that automatically detects file uploads to Amazo
 
 This project demonstrates event-driven automation, serverless computing, Python Lambda development, centralized logging, custom metrics, monitoring alarms, and automated email notifications.
 
+## GitHub Repository
+
+**Repository Name:** `AWS-S3-Lambda-File-Upload-Monitoring-Project`
+
+**Repository URL:** [AWS-S3-Lambda-File-Upload-Monitoring-Project](https://github.com/Irfan-devops1/AWS-S3-Lambda-File-Upload-Monitoring-Project)
+
 ## Project Architecture
 
 ![AWS S3 File Upload Monitoring Architecture](screenshots/01-project-architecture.png)
@@ -195,8 +201,7 @@ The following scenarios were successfully implemented and tested:
 
 ## Project Structure
 
-```text
-AWS-S3-Lambda-File-Upload-Monitoring/
+AWS-S3-Lambda-File-Upload-Monitoring-Project/
 │
 ├── lambda/
 │   └── lambda_function.py
@@ -223,13 +228,11 @@ AWS-S3-Lambda-File-Upload-Monitoring/
 │   ├── 19-gmail-s3-upload-alarm-notification.png
 │   └── 20-cloudwatch-s3-upload-alarm-ok-state.png
 │
-├── lambda/
-│   └── lambda_function.py
-│
+├── .gitignore
+├── LICENSE
 ├── README.md
 ├── INSTALLATION-GUIDE.md
 └── PROJECT-CONFIGURATION.md
-```
 
 ## Installation and Deployment Guide
 
@@ -265,6 +268,10 @@ Additional infrastructure details are available in **[PROJECT-CONFIGURATION.md](
 After successful end-to-end testing, the AWS resources used in this demonstration were deleted.
 
 The Lambda source code, documentation, and project screenshots are preserved locally for future deployment and demonstration.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
