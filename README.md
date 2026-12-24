@@ -4,12 +4,6 @@ A serverless AWS DevOps project that automatically detects file uploads to Amazo
 
 This project demonstrates event-driven automation, serverless computing, Python Lambda development, centralized logging, custom metrics, monitoring alarms, and automated email notifications.
 
-## GitHub Repository
-
-**Repository Name:** `AWS-S3-Lambda-File-Upload-Monitoring-Project`
-
-**Repository URL:** [AWS-S3-Lambda-File-Upload-Monitoring-Project](https://github.com/Irfan-devops1/AWS-S3-Lambda-File-Upload-Monitoring-Project)
-
 ## Project Architecture
 
 ![AWS S3 File Upload Monitoring Architecture](screenshots/01-project-architecture.png)
@@ -232,8 +226,7 @@ AWS-S3-Lambda-File-Upload-Monitoring-Project/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── INSTALLATION-GUIDE.md
-└── PROJECT-CONFIGURATION.md
+└── INSTALLATION-GUIDE.md
 ```
 
 
@@ -255,8 +248,6 @@ For complete deployment instructions, including:
 
 Refer to the complete **[INSTALLATION-GUIDE.md](INSTALLATION-GUIDE.md)**.
 
-Additional infrastructure details are available in **[PROJECT-CONFIGURATION.md](PROJECT-CONFIGURATION.md)**.
-
 ## Security Considerations
 
 - S3 bucket configured for private access.
@@ -268,10 +259,9 @@ Additional infrastructure details are available in **[PROJECT-CONFIGURATION.md](
 
 ## AWS Resource Cleanup
 
-After successful end-to-end testing, the AWS resources used in this demonstration were deleted.
+After successfully completing and validating the end-to-end monitoring and alerting workflow, all AWS resources created for this project were deleted to avoid unnecessary ongoing charges.
 
-The Lambda source code, documentation, and project screenshots are preserved locally for future deployment and demonstration.
-
+The complete Lambda source code, project documentation, architecture diagram, and implementation screenshots are available in this GitHub repository for reference and future deployment.
 
 ## Author
 
