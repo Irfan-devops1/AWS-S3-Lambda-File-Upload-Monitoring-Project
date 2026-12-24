@@ -193,10 +193,11 @@ The following scenarios were successfully implemented and tested:
 - Successful SNS email notification.
 - Alarm recovery to the OK state.
 
+
 ## Project Structure
 
 ```text
-AWS-S3-Lambda-File-Upload-Monitoring-Project/
+.
 │
 ├── lambda/
 │   └── lambda_function.py
@@ -227,6 +228,7 @@ AWS-S3-Lambda-File-Upload-Monitoring-Project/
 ├── LICENSE
 ├── README.md
 └── INSTALLATION-GUIDE.md
+
 ```
 
 
