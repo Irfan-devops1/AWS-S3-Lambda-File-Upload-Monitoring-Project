@@ -201,6 +201,7 @@ The following scenarios were successfully implemented and tested:
 
 ## Project Structure
 
+```text
 AWS-S3-Lambda-File-Upload-Monitoring-Project/
 │
 ├── lambda/
@@ -233,6 +234,8 @@ AWS-S3-Lambda-File-Upload-Monitoring-Project/
 ├── README.md
 ├── INSTALLATION-GUIDE.md
 └── PROJECT-CONFIGURATION.md
+```
+
 
 ## Installation and Deployment Guide
 
@@ -269,9 +272,6 @@ After successful end-to-end testing, the AWS resources used in this demonstratio
 
 The Lambda source code, documentation, and project screenshots are preserved locally for future deployment and demonstration.
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
